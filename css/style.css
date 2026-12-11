@@ -1,0 +1,16 @@
+.slide-img {
+    height: 700px;
+    object-fit: cover;
+    background-color: #444;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.55);
+    border-radius: 8px;
+}
+
+.perso-img {
+    height: 350px;
+    object-fit: cover;
+    background-color: #6c757d;
+}
